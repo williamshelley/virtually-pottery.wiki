@@ -1,0 +1,4 @@
+- Export gif of pot spinning
+- Export images of pot at different camera orientations
+- Control speed of wheel
+- Import glaze/material of pot
